@@ -1,10 +1,10 @@
-# OpenWebUI CLI Tool
+# System42 CLI Tool
 
-A Python CLI tool to interact with OpenWebUI instance, specifically the "General Agent" model.
+A Python CLI tool to interact with System42 OpenWebUI instance, specifically the "General Agent" model.
 
 ## Features
 
-- 🚀 Send messages to OpenWebUI "General Agent" model
+- 🚀 Send messages to System42 "General Agent" model
 - 📝 Print responses from the model  
 - 🎯 Simple command-line interface using typer
 - 🔧 Configurable via environment variables
@@ -24,12 +24,12 @@ A Python CLI tool to interact with OpenWebUI instance, specifically the "General
 2. **Configure:**
    ```bash
    cp .env.example .env
-   # Edit .env with your OpenWebUI details
+   # Edit .env with your System42 details
    ```
 
 3. **Use:**
    ```bash
-   python openwebui_cli.py chat "Hello, how are you?"
+   python system42_cli.py chat "Hello, how are you?"
    ```
 
 ## Installation
@@ -40,7 +40,7 @@ pip install -r requirements.txt
 
 ## Configuration
 
-Set your API key and OpenWebUI base URL as environment variables:
+Set your API key and System42 base URL as environment variables:
 
 ```bash
 export OPENWEBUI_API_KEY="your_api_key_here"
@@ -60,34 +60,34 @@ cp .env.example .env
 
 ```bash
 # Send a message
-python openwebui_cli.py chat "Your message here"
+python system42_cli.py chat "Your message here"
 
 # List available models
-python openwebui_cli.py models
+python system42_cli.py models
 
 # Check configuration
-python openwebui_cli.py config
+python system42_cli.py config
 
 # Get help
-python openwebui_cli.py --help
+python system42_cli.py --help
 ```
 
 ### Advanced Options
 
 ```bash
 # Verbose output
-python openwebui_cli.py chat "Hello" --verbose
+python system42_cli.py chat "Hello" --verbose
 
 # JSON output
-python openwebui_cli.py chat "Hello" --json
+python system42_cli.py chat "Hello" --json
 
 # Use different model
-python openwebui_cli.py chat "Hello" --model "Different Model"
+python system42_cli.py chat "Hello" --model "Different Model"
 ```
 
 ## API Key Setup
 
-1. Go to your OpenWebUI instance (e.g., https://dev.42.advance.io)
+1. Go to your System42 instance (https://dev.42.advance.io)
 2. Navigate to Settings > Account
 3. Generate or copy your API key
 4. Add it to your `.env` file or environment variables
@@ -103,7 +103,7 @@ python openwebui_cli.py chat "Hello" --model "Different Model"
 
 ```
 openwebui_cli_tool/
-├── openwebui_cli.py    # Main CLI application
+├── system42_cli.py     # Main CLI application
 ├── requirements.txt    # Python dependencies
 ├── .env.example       # Environment template
 ├── .gitignore         # Git ignore rules

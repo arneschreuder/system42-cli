@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """
-OpenWebUI CLI Tool
+System42 CLI
 
-A simple CLI tool to interact with OpenWebUI instance using the "General Agent" model.
+A simple CLI tool to interact with System42 OpenWebUI instance using the "General Agent" model.
 """
 
 import os
@@ -16,7 +16,7 @@ from dotenv import load_dotenv
 # Load environment variables from .env file
 load_dotenv()
 
-app = typer.Typer(help="OpenWebUI CLI Tool - Send messages to General Agent model")
+app = typer.Typer(help="System42 CLI - Send messages to General Agent model")
 
 class OpenWebUIClient:
     """Client for interacting with OpenWebUI API"""
@@ -89,7 +89,7 @@ def chat(
     json_output: bool = typer.Option(False, "--json", help="Output raw JSON response"),
     verbose: bool = typer.Option(False, "--verbose", "-v", help="Verbose output")
 ):
-    """Send a message to the OpenWebUI General Agent model"""
+    """Send a message to the System42 General Agent model"""
 
     # Get configuration
     base_url, api_key, default_model = get_config()
@@ -132,7 +132,7 @@ def chat(
 
 @app.command()
 def models():
-    """List available models from OpenWebUI"""
+    """List available models from System42"""
 
     # Get configuration
     base_url, api_key, _ = get_config()
